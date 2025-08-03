@@ -6,6 +6,6 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   server: {
     host: '0.0.0.0',
-    port: 5173, // Optional: Use this or let Vite pick a free port
+    port: 5173, 
   },
 });
