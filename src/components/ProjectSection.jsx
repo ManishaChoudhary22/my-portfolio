@@ -8,15 +8,15 @@ const projects=[
         Image:"/projects/expenseTracker.png",
         tags:["ReactJs","tailwindCss"],
         demoUrl:"#",
-        GithubUrl:"#",
+        GithubUrl:"https://github.com/ManishaChoudhary22/Expense-tracker",
 
     },  
       {
         id:2,
-        title:"Expense-Tracker",
-        description: "A website that can Tracker your Expence and Income built using React.js and Bootstrap" , 
-        Image:"/projects/expenseTracker.png",
-        tags:["ReactJs","tailwindCss"],
+        title:"Amazon Clone App",
+        description: "A Amazon Clone WebSite built with HTML and CSS " , 
+        Image:"/projects/AmezonClone.png",
+        tags:["HTML","CSS"],
         demoUrl:"#",
         GithubUrl:"#",
 

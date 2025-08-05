@@ -6,20 +6,19 @@ const skills=[
     {name:"CSS", level:96, catogory:"frontend"},
     {name:"JavaScript", level:70, catogory:"frontend"},
     {name:"ReactJs", level:90, catogory:"frontend"},
-    {name:"TailWindCss", level:50, catogory:"frontend"},
+    {name:"TailWindCss", level:90, catogory:"frontend"},
 
 
     {name:"MySql", level:70, catogory:"backend"},
-    {name:"PSql", level:30, catogory:"backend"},
-    {name:"MongoDB", level:10, catogory:"backend"},
+    {name:"PSql", level:80, catogory:"backend"},
 
-    {name:"Java", level:98, catogory:"languages"},
+    {name:"Java", level:100, catogory:"languages"},
     {name:"Python", level:89, catogory:"languages"},
-    {name:"C", level:90,
+    {name:"C", level:99,
     catogory:"languages"},
 
-    {name:"VS Code", level:80, catogory:"tools"},
-    {name:"GitHub", level:40, catogory:"tools"},
+    {name:"VS Code", level:90, catogory:"tools"},
+    {name:"GitHub", level:60, catogory:"tools"},
 ];
 
 const catogoies=["all","frontend","backend","tools","languages"]
@@ -32,7 +31,7 @@ export const SkillsSection = () =>{
     return <section id="skills" className="py-10 px-4 relative bg-secondary">
         <div className="container mx-auto max-w-5xl">
             <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">My
-            <span className="text-primary">Skills</span>
+            <span className="text-primary"> Skills</span>
             </h2>
 
             <div className="flex flex-wrap justify-center gap-4 mb-12">

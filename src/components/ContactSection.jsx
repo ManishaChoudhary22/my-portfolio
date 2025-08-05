@@ -46,7 +46,7 @@ export const ContactSection=()=>{
                 <div className="pt-8">
                     <h5 className="font-medium mb-4">Connect With Me</h5>
                     <div className="flex space-x-4 justify-center">
-                        <a><Linkedin/></a>
+                        <a><Linkedin href="https://www.linkedin.com/in/manisha-choudhary-53bb28293?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"/></a>
                         <a><Twitter/></a>
                         <a><Instagram/></a>
                     </div>

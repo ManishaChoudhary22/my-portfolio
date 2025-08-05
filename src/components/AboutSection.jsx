@@ -20,7 +20,7 @@ export const AboutSection=()=>{
                         <a href="#contact" className="cosmic-button">
                             Get in Touch
                         </a>
-                        <a href="/greenresume.pdf"target="_blank" rel="noopener noreferrer"
+                        <a href="public\projects\Manisha_Choudhary_Resume.pdf"target="_blank" rel="noopener noreferrer"
                          className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300 "> Resume </a>
                     </div>
                 </div>
